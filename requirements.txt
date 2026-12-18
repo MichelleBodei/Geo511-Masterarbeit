@@ -1,0 +1,31 @@
+# Python-Pakete fuer die Notebooks 01 bis 03 der Masterarbeit (Geschossflaechen Stadt und Kanton Zuerich)
+# Python 3.11 (verwendet: 3.11.15)
+# Versionen aus der conda-Umgebung "masterarbeit" (C:\AnacondaPython\envs\masterarbeit), Stand 18.12.2026
+# Installation: pip install -r requirements.txt
+
+# Tabellen und Berechnungen
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+statsmodels==0.15.0
+
+# Geodaten (pyogrio, shapely und pyproj bringen GDAL, GEOS und PROJ mit)
+geopandas==1.1.4
+pyogrio==0.13.0
+shapely==2.1.2
+pyproj==3.7.2
+mapclassify==2.10.0
+
+# Raeumliche Statistik (Nachbarschaften, Moran's I, LISA)
+libpysal==4.14.1
+esda==2.9.0
+
+# Grafiken
+matplotlib==3.11.1
+
+# Formatierte Tabellen in den Notebooks (pandas Styler)
+jinja2==3.1.6
+
+# Notebooks und Kernel
+jupyter==1.1.1
+ipykernel==7.3.0
