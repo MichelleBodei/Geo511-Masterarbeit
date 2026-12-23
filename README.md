@@ -1,6 +1,6 @@
 # Geschossflächenbestände von Stadt und Kanton Zürich im Vergleich
 
-Notebooks zur Masterarbeit in GIScience (Universität Zürich, GEO 511). Sie bereiten den Geschossflächenbestand des Kantons Zürich (Geschossflächenmodell des ARE, Stand 31.12.2025) und den Geschossflächenbestand der Stadt Zürich (mapGeschossnutzung, Stand 31.07.2026) auf, verknüpfen beide über die EGID auf Gebäudeebene und vergleichen sie stadtweit, nach BZO-Zonentyp, in den Verdichtungsgebieten und auf verschiedenen räumlichen Ebenen.
+Notebooks zur Masterarbeit in GIScience (Universität Zürich, GEO 511). Sie bereiten den Geschossflächenbestand des Kantons Zürich (Geschossflächenmodell des ARE, Stand des Bestands 31.12.2025) und den Geschossflächenbestand der Stadt Zürich (mapGeschossnutzung, Stand 31.07.2026) auf, verknüpfen beide über den EGID auf Gebäudeebene und vergleichen sie stadtweit, nach statistischer Zone, nach BZO-Zonentyp und in den Verdichtungsgebieten nach kommunalem Richtplan SlöBA.
 
 ## Inhalt
 
@@ -20,9 +20,9 @@ Die beiden Notebooks 01 sind voneinander unabhängig. 02 braucht die Exporte bei
 
 1. **01 Kanton** schreibt `KANTON/PROCESSED/Kanton_GBF_2025_mitEGID_Processed_vNNN.gdb`
 2. **01 Stadt** schreibt `STADT/PROCESSED/Stadt_mapGN_2026_Processed_vNNN.gdb`
-3. **02** liest diese beiden GDB und schreibt `VERGLEICH/PROCESSED/Vergleich_Stadt_Kanton_vNNN.gdb` mit drei Layern und neun CSV-Tabellen
+3. **02 Datenexploration_Vergleich** liest diese beiden GDB und schreibt `VERGLEICH/PROCESSED/Vergleich_Stadt_Kanton_vNNN.gdb` mit drei Layern und neun CSV-Tabellen
 
-**Exportschalter:** Jedes Notebook schreibt nur, wenn in Zelle 2 `EXPORTIEREN = True` gesetzt ist. Jeder Export legt eine neue Version an (v001, v002, …), bestehende Versionen werden nie überschrieben.
+**Exportschalter:** Jedes Notebook schreibt nur, wenn in Zelle 2 `EXPORTIEREN = True` gesetzt ist. Jeder Export legt eine neue Version an (v001, v002, …), bestehende Versionen werden nicht überschrieben.
 
 **Versionen nachführen:** Welche Versionen 02 liest, steht von Hand in dessen Zelle 2: `kanton_gdb` (aktuell v008) und `stadt_gdb` (aktuell v005). Nach einem neuen Export in einem Notebook 01 müssen diese Angaben angepasst werden.
 

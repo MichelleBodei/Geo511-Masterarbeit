@@ -3,6 +3,8 @@
 # Versionen aus der conda-Umgebung "masterarbeit" (C:\AnacondaPython\envs\masterarbeit), Stand 18.12.2026
 # Installation: pip install -r requirements.txt
 
+# Anmerkung: Dieses File wurde erstellt mit Claude (Anthropic), Version Fable 5.2 (2026): Anthropic, San Francisco, https://claude.ai.
+
 # Tabellen und Berechnungen
 pandas==3.0.3
 numpy==2.4.6

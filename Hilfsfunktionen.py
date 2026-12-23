@@ -8,6 +8,7 @@
 #   from hilfsfunktionen import erstelle_versionierte_gdb, exportiere_layer_in_gdb
 # geladen
 
+# Anmerkung: Der gesamte Python-Code wurde erstellt mit Claude (Anthropic), Version Fable 5.2 (2026): Anthropic, San Francisco, https://claude.ai.
 
 import re
 import pyogrio
